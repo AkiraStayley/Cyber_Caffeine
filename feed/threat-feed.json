@@ -1,11 +1,18 @@
 {
- "generated_at": "2026-11-30T01:20:23+00:00",
- "news": [],
+ "generated_at": "2026-11-30T07:30:43+00:00",
+ "news": [
+  {
+   "id": "news-bb42441983ef0001",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "detail": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The\u2026",
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+  }
+ ],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-11-29",
-  "summary": "3 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-11-30",
+  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
