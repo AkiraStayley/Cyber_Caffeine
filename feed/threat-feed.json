@@ -1,32 +1,7 @@
 {
- "generated_at": "2026-11-29T15:39:05+00:00",
+ "generated_at": "2026-11-30T01:20:23+00:00",
  "news": [],
- "alerts": [
-  {
-   "id": "CVE-2026-120705",
-   "title": "CVE-2026-120705: OSGeo GeoServer",
-   "detail": "OSGeo GeoServer XML Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-129243",
-   "title": "CVE-2026-129243: OSGeo GeoServer",
-   "detail": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-136716",
-   "title": "CVE-2026-136716: Drupal Core",
-   "detail": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  }
- ],
+ "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
