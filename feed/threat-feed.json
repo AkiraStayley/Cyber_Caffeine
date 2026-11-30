@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:24:12+00:00",
+ "generated_at": "2026-11-30T23:43:12+00:00",
  "news": [
   {
    "id": "news-98a346af275e20e1",
@@ -14,7 +14,24 @@
    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "CVE-2026-125160",
+   "title": "CVE-2026-125160: TYPO3 TYPO3 CMS",
+   "detail": "TYPO3 CMS Information Disclosure Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-61500",
+   "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS)",
+   "detail": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  }
+ ],
  "advisories": [],
  "outages": [],
  "report": {
