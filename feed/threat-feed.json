@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-11-30T07:30:43+00:00",
+ "generated_at": "2026-11-30T19:24:12+00:00",
  "news": [
   {
-   "id": "news-bb42441983ef0001",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "detail": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The\u2026",
-   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+   "id": "news-98a346af275e20e1",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "detail": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The\u2026",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+  },
+  {
+   "id": "news-b6dcf4536bc0a74f",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "detail": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly\u2026",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
   }
  ],
  "alerts": [],
