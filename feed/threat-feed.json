@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T23:43:12+00:00",
+ "generated_at": "2026-12-01T07:30:45+00:00",
  "news": [
   {
-   "id": "news-98a346af275e20e1",
-   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "detail": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The\u2026",
-   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+   "id": "news-32213a0307af4ca8",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "detail": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
   },
   {
-   "id": "news-b6dcf4536bc0a74f",
-   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "detail": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly\u2026",
-   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+   "id": "news-403dd4f2ca743033",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "detail": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
   }
  ],
  "alerts": [
@@ -35,7 +35,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-11-30",
-  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
+  "date": "2026-12-01",
+  "summary": "2 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
