@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-02T02:50:00+00:00",
+ "generated_at": "2026-12-02T07:30:49+00:00",
  "news": [
+  {
+   "id": "news-3821056ce961c81f",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "detail": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The\u2026",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+  },
   {
    "id": "news-c703e7c4e607a050",
    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "detail": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A\u2026",
    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-  },
-  {
-   "id": "news-8fa00f315dca2190",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "detail": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as\u2026",
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
   }
  ],
  "alerts": [
