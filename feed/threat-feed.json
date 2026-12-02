@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-01T07:30:45+00:00",
+ "generated_at": "2026-12-02T02:50:00+00:00",
  "news": [
   {
-   "id": "news-32213a0307af4ca8",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "detail": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+   "id": "news-c703e7c4e607a050",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "detail": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A\u2026",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
   },
   {
-   "id": "news-403dd4f2ca743033",
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "detail": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+   "id": "news-8fa00f315dca2190",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "detail": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as\u2026",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
   }
  ],
  "alerts": [
@@ -35,7 +35,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "summary": "2 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
