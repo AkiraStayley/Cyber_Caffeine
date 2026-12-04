@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-04T07:30:43+00:00",
+ "generated_at": "2026-12-04T14:57:34+00:00",
  "news": [
   {
-   "id": "news-793940aac370e01b",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "detail": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the\u2026",
-   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+   "id": "news-b28747164e9327a5",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "detail": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history\u2026",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
   },
   {
-   "id": "news-7dc9a163ecc1c162",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   "id": "news-5b341a7601546984",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "detail": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company\u2026",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
   }
  ],
  "alerts": [
@@ -24,14 +24,7 @@
    "ransomware": false
   }
  ],
- "advisories": [
-  {
-   "id": "adv-ncsc-1c76477d64d1d655",
-   "title": "NCSC: NCSC advises urgent action on migration to post-quantum cryptography",
-   "detail": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
-  }
- ],
+ "advisories": [],
  "outages": [],
  "report": {
   "date": "2026-12-04",
