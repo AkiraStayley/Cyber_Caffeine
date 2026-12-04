@@ -1,20 +1,29 @@
 {
- "generated_at": "2026-12-03T07:38:12+00:00",
+ "generated_at": "2026-12-04T07:30:43+00:00",
  "news": [
   {
-   "id": "news-6b4cd4452552dfc6",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "detail": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed\u2026",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+   "id": "news-793940aac370e01b",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "detail": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the\u2026",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
   },
   {
-   "id": "news-8c9e07c24d82057a",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "detail": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858,\u2026",
-   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+   "id": "news-7dc9a163ecc1c162",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "CVE-2026-87887",
+   "title": "CVE-2026-87887: Acronis Acronis Backup",
+   "detail": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  }
+ ],
  "advisories": [
   {
    "id": "adv-ncsc-1c76477d64d1d655",
@@ -25,7 +34,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-03",
-  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
+  "date": "2026-12-04",
+  "summary": "1 new actively exploited vulnerability in the last 48 hours."
  }
 }
