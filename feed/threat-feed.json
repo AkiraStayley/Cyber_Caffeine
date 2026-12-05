@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-05T07:30:42+00:00",
+ "generated_at": "2026-12-05T15:43:51+00:00",
  "news": [
   {
-   "id": "news-7f0a00258ceb5ee5",
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "detail": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group\u2026",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+   "id": "news-400e7dc88988082e",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "detail": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan\u2026",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
   },
   {
-   "id": "news-161b9f91c0fec8d8",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities\u2026",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+   "id": "news-c35a2012f81e6001",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "detail": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack\u2026",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
   }
  ],
  "alerts": [
