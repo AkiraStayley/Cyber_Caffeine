@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-05T00:12:27+00:00",
+ "generated_at": "2026-12-05T07:30:42+00:00",
  "news": [
   {
-   "id": "news-b28747164e9327a5",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "detail": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history\u2026",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+   "id": "news-7f0a00258ceb5ee5",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "detail": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group\u2026",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
   },
   {
-   "id": "news-5b341a7601546984",
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "detail": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company\u2026",
-   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+   "id": "news-161b9f91c0fec8d8",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities\u2026",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
   }
  ],
  "alerts": [
@@ -51,7 +51,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-04",
-  "summary": "1 new actively exploited vulnerability in the last 48 hours."
+  "date": "2026-12-05",
+  "summary": "4 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
