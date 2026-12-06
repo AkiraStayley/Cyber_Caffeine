@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-06T03:56:15+00:00",
+ "generated_at": "2026-12-06T07:30:44+00:00",
  "news": [
   {
-   "id": "news-400e7dc88988082e",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "detail": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan\u2026",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+   "id": "news-5c77d82f12d5ea51",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "detail": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in\u2026",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
   },
   {
-   "id": "news-c35a2012f81e6001",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "detail": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack\u2026",
-   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+   "id": "news-3ccc371bffd4038a",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "detail": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The\u2026",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
   }
  ],
  "alerts": [
@@ -43,7 +43,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-05",
-  "summary": "4 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-06",
+  "summary": "3 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
