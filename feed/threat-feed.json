@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-07T02:53:53+00:00",
+ "generated_at": "2026-12-07T07:30:45+00:00",
  "news": [
   {
-   "id": "news-5c77d82f12d5ea51",
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "detail": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in\u2026",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+   "id": "news-7ba5cdccf5e30270",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "detail": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the\u2026",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
   },
   {
-   "id": "news-3ccc371bffd4038a",
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "detail": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The\u2026",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+   "id": "news-a41179952f244b51",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "detail": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS\u2026",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
   }
  ],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-06",
-  "summary": "3 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-07",
+  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
