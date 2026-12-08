@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:48:16+00:00",
+ "generated_at": "2026-12-08T07:30:42+00:00",
  "news": [
   {
    "id": "news-c70e756845d948e9",
@@ -34,7 +34,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "summary": "1 new actively exploited vulnerability in the last 48 hours."
  }
 }
