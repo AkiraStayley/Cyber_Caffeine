@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-08T18:40:09+00:00",
+ "generated_at": "2026-12-09T07:30:44+00:00",
  "news": [
   {
-   "id": "news-b0cc228482dbf093",
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "detail": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for\u2026",
-   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+   "id": "news-3afb3ea310795702",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "detail": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the\u2026",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
   },
   {
-   "id": "news-cb0be675e5d0824c",
-   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "detail": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as\u2026",
-   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+   "id": "news-26a85b116311b546",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "detail": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft\u2026",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
   }
  ],
  "alerts": [
@@ -34,7 +34,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "summary": "1 new actively exploited vulnerability in the last 48 hours."
  }
 }
