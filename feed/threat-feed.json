@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:30:44+00:00",
+ "generated_at": "2026-12-09T12:46:03+00:00",
  "news": [
   {
    "id": "news-3afb3ea310795702",
@@ -25,6 +25,12 @@
   }
  ],
  "advisories": [
+  {
+   "id": "adv-cert-eu-fc5d3cebeb67143e",
+   "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+  },
   {
    "id": "adv-cert-eu-9ceaf7931d7edcb5",
    "title": "CERT-EU: 2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
