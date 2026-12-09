@@ -1,20 +1,68 @@
 {
- "generated_at": "2026-12-09T12:46:03+00:00",
+ "generated_at": "2026-12-09T21:13:32+00:00",
  "news": [
   {
-   "id": "news-3afb3ea310795702",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "detail": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the\u2026",
-   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+   "id": "news-be42a82a217addd4",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "detail": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)\u2026",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
   {
-   "id": "news-26a85b116311b546",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "detail": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft\u2026",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+   "id": "news-180c455b0154719c",
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "detail": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux\u2026",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-23871",
+   "title": "CVE-2026-23871: Meta Platforms WhatsApp",
+   "detail": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-52910",
+   "title": "CVE-2026-52910: Linux Kernel",
+   "detail": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142748",
+   "title": "CVE-2026-142748: Microsoft .NET Framework",
+   "detail": "Microsoft .NET Framework Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145717",
+   "title": "CVE-2026-145717: F5 BIG-IP APM",
+   "detail": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144435",
+   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team",
+   "detail": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-131530",
+   "title": "CVE-2026-131530: Cisco Secure Email Gateway",
+   "detail": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-145693",
    "title": "CVE-2026-145693: Microsoft Exchange Server",
@@ -26,21 +74,21 @@
  ],
  "advisories": [
   {
+   "id": "adv-ncsc-601afef2470b21f6",
+   "title": "NCSC: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "detail": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  {
    "id": "adv-cert-eu-fc5d3cebeb67143e",
    "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
    "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
-  },
-  {
-   "id": "adv-cert-eu-9ceaf7931d7edcb5",
-   "title": "CERT-EU: 2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
-   "detail": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
   }
  ],
  "outages": [],
  "report": {
   "date": "2026-12-09",
-  "summary": "1 new actively exploited vulnerability in the last 48 hours."
+  "summary": "7 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
