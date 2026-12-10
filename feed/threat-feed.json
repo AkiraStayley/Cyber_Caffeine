@@ -1,20 +1,28 @@
 {
- "generated_at": "2026-12-10T18:58:07+00:00",
+ "generated_at": "2026-12-10T22:56:47+00:00",
  "news": [
   {
-   "id": "news-35c3cef3576b1f69",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "detail": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+   "id": "news-9c4e2559dc9615d9",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "detail": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication\u2026",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
   },
   {
-   "id": "news-be42a82a217addd4",
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "detail": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)\u2026",
-   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+   "id": "news-7439ef6d511e00b4",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "detail": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper\u2026",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-142748",
+   "title": "CVE-2026-142748: Microsoft .NET Framework",
+   "detail": "Microsoft .NET Framework Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": true
+  },
   {
    "id": "CVE-2026-136858",
    "title": "CVE-2026-136858: JetBrains TeamCity",
@@ -40,6 +48,14 @@
    "ransomware": false
   },
   {
+   "id": "CVE-2026-105519",
+   "title": "CVE-2026-105519: Microsoft Windows",
+   "detail": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
    "id": "CVE-2026-23871",
    "title": "CVE-2026-23871: Meta Platforms WhatsApp",
    "detail": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
@@ -52,14 +68,6 @@
    "title": "CVE-2026-52910: Linux Kernel",
    "detail": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-142748",
-   "title": "CVE-2026-142748: Microsoft .NET Framework",
-   "detail": "Microsoft .NET Framework Code Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
   },
@@ -96,6 +104,18 @@
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
   },
   {
+   "id": "adv-cert-eu-ded8e2bcb331244d",
+   "title": "CERT-EU: 2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "detail": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/"
+  },
+  {
+   "id": "adv-cert-eu-fc5d3cebeb67143e",
+   "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+  },
+  {
    "id": "adv-cert-eu-807392fbddd83640",
    "title": "CERT-EU: 2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
    "detail": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote\u2026",
@@ -106,17 +126,11 @@
    "title": "CERT-EU: 2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
    "detail": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile.\u2026",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
-  },
-  {
-   "id": "adv-cert-eu-fc5d3cebeb67143e",
-   "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-   "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
   }
  ],
  "outages": [],
  "report": {
   "date": "2026-12-10",
-  "summary": "6 new actively exploited vulnerabilities in the last 48 hours."
+  "summary": "10 new actively exploited vulnerabilities in the last 48 hours. 1 is known to be used by ransomware gangs: patch those first."
  }
 }
