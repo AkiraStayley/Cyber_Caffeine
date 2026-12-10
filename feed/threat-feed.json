@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:30:50+00:00",
+ "generated_at": "2026-12-10T18:58:07+00:00",
  "news": [
   {
    "id": "news-35c3cef3576b1f69",
@@ -15,6 +15,30 @@
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-136858",
+   "title": "CVE-2026-136858: JetBrains TeamCity",
+   "detail": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-147577",
+   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager",
+   "detail": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-0342",
+   "title": "CVE-2026-0342: Palo Alto Networks PAN-OS",
+   "detail": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-23871",
    "title": "CVE-2026-23871: Meta Platforms WhatsApp",
@@ -70,6 +94,18 @@
    "title": "NCSC: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "detail": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  {
+   "id": "adv-cert-eu-807392fbddd83640",
+   "title": "CERT-EU: 2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "detail": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+  },
+  {
+   "id": "adv-cert-eu-5d84df8f584c273a",
+   "title": "CERT-EU: 2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+   "detail": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile.\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
   },
   {
    "id": "adv-cert-eu-fc5d3cebeb67143e",
