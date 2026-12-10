@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-10T03:45:45+00:00",
+ "generated_at": "2026-12-10T07:30:50+00:00",
  "news": [
+  {
+   "id": "news-35c3cef3576b1f69",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "detail": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+  },
   {
    "id": "news-be42a82a217addd4",
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
    "detail": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)\u2026",
    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-  },
-  {
-   "id": "news-180c455b0154719c",
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "detail": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux\u2026",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
   }
  ],
  "alerts": [
@@ -80,7 +80,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-09",
-  "summary": "7 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-10",
+  "summary": "6 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
