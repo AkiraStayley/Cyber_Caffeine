@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-10T22:56:47+00:00",
+ "generated_at": "2026-12-11T07:31:11+00:00",
  "news": [
+  {
+   "id": "news-95ba4e296d001275",
+   "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+   "detail": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote\u2026",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+  },
   {
    "id": "news-9c4e2559dc9615d9",
    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
    "detail": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication\u2026",
    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-  },
-  {
-   "id": "news-7439ef6d511e00b4",
-   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-   "detail": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper\u2026",
-   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
   }
  ],
  "alerts": [
@@ -130,7 +130,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "summary": "10 new actively exploited vulnerabilities in the last 48 hours. 1 is known to be used by ransomware gangs: patch those first."
  }
 }
