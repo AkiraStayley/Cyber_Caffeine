@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-11T07:31:11+00:00",
+ "generated_at": "2026-12-11T23:39:43+00:00",
  "news": [
   {
-   "id": "news-95ba4e296d001275",
-   "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
-   "detail": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote\u2026",
-   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+   "id": "news-05135b739b79bc5b",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "detail": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
   },
   {
-   "id": "news-9c4e2559dc9615d9",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "detail": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication\u2026",
-   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+   "id": "news-c88ce3ac6b979191",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "detail": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
   }
  ],
  "alerts": [
@@ -22,6 +22,14 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": true
+  },
+  {
+   "id": "CVE-2026-140097",
+   "title": "CVE-2026-140097: Vite Vite",
+   "detail": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
   },
   {
    "id": "CVE-2026-136858",
@@ -98,12 +106,6 @@
  ],
  "advisories": [
   {
-   "id": "adv-ncsc-601afef2470b21f6",
-   "title": "NCSC: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-   "detail": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
-   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
-  },
-  {
    "id": "adv-cert-eu-ded8e2bcb331244d",
    "title": "CERT-EU: 2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
    "detail": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass\u2026",
@@ -131,6 +133,6 @@
  "outages": [],
  "report": {
   "date": "2026-12-11",
-  "summary": "10 new actively exploited vulnerabilities in the last 48 hours. 1 is known to be used by ransomware gangs: patch those first."
+  "summary": "11 new actively exploited vulnerabilities in the last 48 hours. 1 is known to be used by ransomware gangs: patch those first."
  }
 }
