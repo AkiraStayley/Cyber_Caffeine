@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:39:43+00:00",
+ "generated_at": "2026-12-12T02:53:29+00:00",
  "news": [
   {
    "id": "news-05135b739b79bc5b",
@@ -15,14 +15,6 @@
   }
  ],
  "alerts": [
-  {
-   "id": "CVE-2026-142748",
-   "title": "CVE-2026-142748: Microsoft .NET Framework",
-   "detail": "Microsoft .NET Framework Code Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": true
-  },
   {
    "id": "CVE-2026-140097",
    "title": "CVE-2026-140097: Vite Vite",
@@ -60,46 +52,6 @@
    "title": "CVE-2026-105519: Microsoft Windows",
    "detail": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-23871",
-   "title": "CVE-2026-23871: Meta Platforms WhatsApp",
-   "detail": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-52910",
-   "title": "CVE-2026-52910: Linux Kernel",
-   "detail": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-145717",
-   "title": "CVE-2026-145717: F5 BIG-IP APM",
-   "detail": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-144435",
-   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team",
-   "detail": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-131530",
-   "title": "CVE-2026-131530: Cisco Secure Email Gateway",
-   "detail": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
   }
