@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12T18:09:58+00:00",
+ "generated_at": "2026-12-12T22:20:59+00:00",
  "news": [
   {
-   "id": "news-05135b739b79bc5b",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "detail": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+   "id": "news-33205b2c90ccf9f7",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "detail": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older\u2026",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
   },
   {
-   "id": "news-c88ce3ac6b979191",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "detail": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+   "id": "news-4e897eff3b0ce097",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "detail": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It\u2026",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
   }
  ],
  "alerts": [
@@ -62,12 +62,6 @@
    "title": "CERT-EU: 2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
    "detail": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass\u2026",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-027/"
-  },
-  {
-   "id": "adv-cert-eu-fc5d3cebeb67143e",
-   "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-   "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
   }
  ],
  "outages": [],
