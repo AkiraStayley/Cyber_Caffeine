@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:53:29+00:00",
+ "generated_at": "2026-12-12T07:31:01+00:00",
  "news": [
   {
    "id": "news-05135b739b79bc5b",
@@ -84,7 +84,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-11",
-  "summary": "11 new actively exploited vulnerabilities in the last 48 hours. 1 is known to be used by ransomware gangs: patch those first."
+  "date": "2026-12-12",
+  "summary": "5 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
