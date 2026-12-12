@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:31:01+00:00",
+ "generated_at": "2026-12-12T18:09:58+00:00",
  "news": [
   {
    "id": "news-05135b739b79bc5b",
@@ -68,18 +68,6 @@
    "title": "CERT-EU: 2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
    "detail": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code\u2026",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
-  },
-  {
-   "id": "adv-cert-eu-807392fbddd83640",
-   "title": "CERT-EU: 2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
-   "detail": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway. The vulnerability could allow an unauthenticated, remote\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
-  },
-  {
-   "id": "adv-cert-eu-5d84df8f584c273a",
-   "title": "CERT-EU: 2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
-   "detail": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile.\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
   }
  ],
  "outages": [],
