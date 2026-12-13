@@ -1,17 +1,11 @@
 {
- "generated_at": "2026-12-13T07:30:41+00:00",
+ "generated_at": "2026-12-13T21:49:33+00:00",
  "news": [
   {
    "id": "news-69e168621df9b11b",
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "detail": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been\u2026",
    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-   "id": "news-33205b2c90ccf9f7",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "detail": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older\u2026",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
   }
  ],
  "alerts": [
