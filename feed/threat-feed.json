@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12T22:20:59+00:00",
+ "generated_at": "2026-12-13T07:30:41+00:00",
  "news": [
+  {
+   "id": "news-69e168621df9b11b",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "detail": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been\u2026",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
   {
    "id": "news-33205b2c90ccf9f7",
    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
    "detail": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older\u2026",
    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-  },
-  {
-   "id": "news-4e897eff3b0ce097",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "detail": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It\u2026",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
   }
  ],
  "alerts": [
@@ -22,51 +22,12 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
-  },
-  {
-   "id": "CVE-2026-136858",
-   "title": "CVE-2026-136858: JetBrains TeamCity",
-   "detail": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-147577",
-   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager",
-   "detail": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-0342",
-   "title": "CVE-2026-0342: Palo Alto Networks PAN-OS",
-   "detail": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-105519",
-   "title": "CVE-2026-105519: Microsoft Windows",
-   "detail": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
   }
  ],
- "advisories": [
-  {
-   "id": "adv-cert-eu-ded8e2bcb331244d",
-   "title": "CERT-EU: 2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-   "detail": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical. An attacker can exploit the vulnerabilities to bypass\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/"
-  }
- ],
+ "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-12",
-  "summary": "5 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-13",
+  "summary": "1 new actively exploited vulnerability in the last 48 hours."
  }
 }
