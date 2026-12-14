@@ -1,27 +1,11 @@
 {
- "generated_at": "2026-12-13T21:49:33+00:00",
- "news": [
-  {
-   "id": "news-69e168621df9b11b",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "detail": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been\u2026",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  }
- ],
- "alerts": [
-  {
-   "id": "CVE-2026-140097",
-   "title": "CVE-2026-140097: Vite Vite",
-   "detail": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  }
- ],
+ "generated_at": "2026-12-14T07:31:16+00:00",
+ "news": [],
+ "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-13",
-  "summary": "1 new actively exploited vulnerability in the last 48 hours."
+  "date": "2026-12-14",
+  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
