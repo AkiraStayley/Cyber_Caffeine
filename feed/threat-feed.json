@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T01:59:32+00:00",
+ "generated_at": "2026-12-15T07:30:47+00:00",
  "news": [
   {
    "id": "news-89f4fff0c56d76b6",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "detail": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'\u2026",
+   "detail": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'\u2026",
    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
   },
   {
