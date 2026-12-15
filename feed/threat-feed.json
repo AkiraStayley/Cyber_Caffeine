@@ -1,11 +1,24 @@
 {
- "generated_at": "2026-12-14T07:31:16+00:00",
- "news": [],
+ "generated_at": "2026-12-15T01:59:32+00:00",
+ "news": [
+  {
+   "id": "news-89f4fff0c56d76b6",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "detail": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'\u2026",
+   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+  },
+  {
+   "id": "news-8c8f2f3fb2bf405b",
+   "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+   "detail": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in\u2026",
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  }
+ ],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
