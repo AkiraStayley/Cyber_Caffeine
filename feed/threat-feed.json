@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-16T07:30:35+00:00",
+ "generated_at": "2026-12-16T17:20:51+00:00",
  "news": [
   {
-   "id": "news-c4289faf79d08915",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "detail": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update,\u2026",
-   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+   "id": "news-a55e01e3a2a41ea8",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "detail": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost\u2026",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
   },
   {
-   "id": "news-60487b18e1191178",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active\u2026",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   "id": "news-af2ba41796a23379",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "detail": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
   }
  ],
  "alerts": [
