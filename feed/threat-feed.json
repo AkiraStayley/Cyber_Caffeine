@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-17T07:30:37+00:00",
+ "generated_at": "2026-12-17T13:18:33+00:00",
  "news": [
   {
-   "id": "news-708f0d816b50c740",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "detail": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites\u2026",
-   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+   "id": "news-13ec58c57b993e67",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "detail": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m.\u2026",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
   },
   {
-   "id": "news-3f6148b68b3bf0a6",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "detail": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+   "id": "news-ed76fc4433e88c58",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "detail": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   }
  ],
  "alerts": [
@@ -208,7 +208,20 @@
    "ransomware": false
   }
  ],
- "advisories": [],
+ "advisories": [
+  {
+   "id": "adv-cert-eu-5db657a8c1033d4b",
+   "title": "CERT-EU: 2026-029: Critical Vulnerability in Keycloak",
+   "detail": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
+  },
+  {
+   "id": "adv-cert-eu-2f24cb4523cd7181",
+   "title": "CERT-EU: 2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "detail": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/"
+  }
+ ],
  "outages": [],
  "report": {
   "date": "2026-12-17",
