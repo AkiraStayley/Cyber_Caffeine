@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-16T22:38:07+00:00",
+ "generated_at": "2026-12-17T07:30:37+00:00",
  "news": [
   {
-   "id": "news-a55e01e3a2a41ea8",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "detail": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost\u2026",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+   "id": "news-708f0d816b50c740",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "detail": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites\u2026",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
   },
   {
-   "id": "news-af2ba41796a23379",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "detail": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+   "id": "news-3f6148b68b3bf0a6",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "detail": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
   }
  ],
  "alerts": [
@@ -211,7 +211,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-16",
-  "summary": "2 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-17",
+  "summary": "24 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
