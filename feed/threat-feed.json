@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-18T00:33:32+00:00",
+ "generated_at": "2026-12-18T07:30:58+00:00",
  "news": [
   {
-   "id": "news-13ec58c57b993e67",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "detail": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m.\u2026",
-   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+   "id": "news-2bd2e75cb227c591",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "detail": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published\u2026",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
   },
   {
-   "id": "news-ed76fc4433e88c58",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "detail": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+   "id": "news-5a1980c1988ffc52",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "detail": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   }
  ],
  "alerts": [
@@ -232,7 +232,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-17",
-  "summary": "24 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-18",
+  "summary": "25 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
