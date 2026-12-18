@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:55:12+00:00",
+ "generated_at": "2026-12-18T21:58:37+00:00",
  "news": [
   {
    "id": "news-cc0805a8f1cfd995",
@@ -15,6 +15,86 @@
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-152070",
+   "title": "CVE-2026-152070: Acronis Acronis Backup",
+   "detail": "Acronis Backup Improper Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152079",
+   "title": "CVE-2026-152079: Acronis Acronis Backup",
+   "detail": "Acronis Backup OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146888",
+   "title": "CVE-2026-146888: Mitel MiCollab",
+   "detail": "Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146879",
+   "title": "CVE-2026-146879: Mitel MiCollab",
+   "detail": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146868",
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice",
+   "detail": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146859",
+   "title": "CVE-2026-146859: Mitel MiCollab",
+   "detail": "Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146857",
+   "title": "CVE-2026-146857: Mitel MiCollab",
+   "detail": "Mitel MiCollab SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155117",
+   "title": "CVE-2026-155117: Mitel MiCollab",
+   "detail": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155111",
+   "title": "CVE-2026-155111: Mitel MiCollab",
+   "detail": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155112",
+   "title": "CVE-2026-155112: Mitel MiCollab",
+   "detail": "Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-151754",
    "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG)",
