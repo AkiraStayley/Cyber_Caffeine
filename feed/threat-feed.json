@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:48:14+00:00",
+ "generated_at": "2026-12-18T00:33:32+00:00",
  "news": [
   {
    "id": "news-13ec58c57b993e67",
@@ -212,22 +212,6 @@
    "title": "CVE-2026-145705: Microsoft Windows",
    "detail": "Microsoft Windows Out-of-bounds Read Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-142119",
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace",
-   "detail": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-123903",
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server",
-   "detail": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
   }
