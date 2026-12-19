@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-19T01:17:03+00:00",
+ "generated_at": "2026-12-19T06:24:14+00:00",
  "news": [
   {
-   "id": "news-cc0805a8f1cfd995",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "detail": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in\u2026",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+   "id": "news-0841f86686a722e7",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "detail": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a\u2026",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
   },
   {
-   "id": "news-f2b31041d236f9a1",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "detail": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target\u2026",
-   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+   "id": "news-6842dc17ec396b10",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "detail": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
   }
  ],
  "alerts": [
@@ -136,7 +136,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-18",
-  "summary": "25 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-19",
+  "summary": "13 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
