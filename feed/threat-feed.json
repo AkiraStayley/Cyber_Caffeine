@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-20T02:23:48+00:00",
- "news": [
-  {
-   "id": "news-237f9ceaedca1265",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "detail": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the\u2026",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
-  },
-  {
-   "id": "news-492f9b46b46e28d3",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "detail": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your\u2026",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-  }
- ],
+ "generated_at": "2026-12-20T07:30:34+00:00",
+ "news": [],
  "alerts": [
   {
    "id": "CVE-2026-152070",
@@ -99,7 +86,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-19",
-  "summary": "13 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-20",
+  "summary": "10 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
