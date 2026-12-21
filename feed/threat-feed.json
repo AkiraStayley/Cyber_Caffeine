@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T02:01:42+00:00",
+ "generated_at": "2026-12-21T07:30:43+00:00",
  "news": [],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-20",
-  "summary": "10 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-21",
+  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
