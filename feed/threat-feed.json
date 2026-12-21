@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:38:25+00:00",
+ "generated_at": "2026-12-21T18:56:02+00:00",
  "news": [
   {
    "id": "news-d25667245801918d",
@@ -15,7 +15,14 @@
   }
  ],
  "alerts": [],
- "advisories": [],
+ "advisories": [
+  {
+   "id": "adv-cert-eu-5db657a8c1033d4b",
+   "title": "CERT-EU: 2026-029: Critical Vulnerability in Keycloak",
+   "detail": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local\u2026",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
+  }
+ ],
  "outages": [],
  "report": {
   "date": "2026-12-21",
