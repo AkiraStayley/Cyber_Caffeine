@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T07:30:31+00:00",
+ "generated_at": "2026-12-22T14:13:52+00:00",
  "news": [
   {
-   "id": "news-1275d9a358d9f7db",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "detail": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and\u2026",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+   "id": "news-333b82c6454640ef",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "detail": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and\u2026",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
   },
   {
-   "id": "news-03e08597edede43f",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "detail": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is\u2026",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+   "id": "news-02c455e249e08c9a",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "detail": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research\u2026",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
   }
  ],
  "alerts": [],
