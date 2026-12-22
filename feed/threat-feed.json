@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:13:52+00:00",
+ "generated_at": "2026-12-22T21:27:37+00:00",
  "news": [
   {
    "id": "news-333b82c6454640ef",
@@ -14,7 +14,24 @@
    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "CVE-2026-138442",
+   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
+   "detail": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145459",
+   "title": "CVE-2026-145459: Apple iOS and iPadOS",
+   "detail": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  }
+ ],
  "advisories": [
   {
    "id": "adv-cert-eu-5db657a8c1033d4b",
