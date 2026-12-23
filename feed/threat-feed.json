@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T21:27:37+00:00",
+ "generated_at": "2026-12-23T07:30:45+00:00",
  "news": [
   {
-   "id": "news-333b82c6454640ef",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "detail": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and\u2026",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+   "id": "news-103d800d193f97bd",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "detail": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the\u2026",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
   },
   {
-   "id": "news-02c455e249e08c9a",
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "detail": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research\u2026",
-   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+   "id": "news-4ec7d1bac5d1045a",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "detail": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA)\u2026",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
   }
  ],
  "alerts": [
@@ -42,7 +42,7 @@
  ],
  "outages": [],
  "report": {
-  "date": "2026-12-22",
-  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
+  "date": "2026-12-23",
+  "summary": "2 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
