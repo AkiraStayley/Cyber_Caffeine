@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:57:11+00:00",
+ "generated_at": "2026-12-23T21:19:04+00:00",
  "news": [
   {
    "id": "news-c15c7b0015660e5a",
@@ -15,6 +15,38 @@
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-156442",
+   "title": "CVE-2026-156442: Quantum CatDV",
+   "detail": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156441",
+   "title": "CVE-2026-156441: Quantum CatDV",
+   "detail": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-125615",
+   "title": "CVE-2026-125615: Six Apart Movable Type",
+   "detail": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144980",
+   "title": "CVE-2026-144980: Six Apart Movable Type",
+   "detail": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-138442",
    "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
@@ -32,14 +64,7 @@
    "ransomware": false
   }
  ],
- "advisories": [
-  {
-   "id": "adv-cert-eu-5db657a8c1033d4b",
-   "title": "CERT-EU: 2026-029: Critical Vulnerability in Keycloak",
-   "detail": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local\u2026",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
-  }
- ],
+ "advisories": [],
  "outages": [],
  "report": {
   "date": "2026-12-23",
