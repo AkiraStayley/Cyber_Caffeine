@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T07:30:50+00:00",
+ "generated_at": "2026-12-24T13:59:35+00:00",
  "news": [
   {
-   "id": "news-1d81e82624abee63",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "detail": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with\u2026",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   "id": "news-512773064f913250",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "detail": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign\u2026",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
   },
   {
-   "id": "news-345cdcb168dd43d0",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of\u2026",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+   "id": "news-ce0a01345b9eb5a2",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "detail": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score:\u2026",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   }
  ],
  "alerts": [
