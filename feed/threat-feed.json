@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T21:19:04+00:00",
+ "generated_at": "2026-12-24T07:30:50+00:00",
  "news": [
   {
-   "id": "news-c15c7b0015660e5a",
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "detail": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a\u2026",
-   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+   "id": "news-1d81e82624abee63",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "detail": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with\u2026",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
   },
   {
-   "id": "news-48b1fa654dd59d51",
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "detail": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel\u2026",
-   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+   "id": "news-345cdcb168dd43d0",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of\u2026",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   }
  ],
  "alerts": [
@@ -67,7 +67,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-23",
-  "summary": "2 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-24",
+  "summary": "6 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
