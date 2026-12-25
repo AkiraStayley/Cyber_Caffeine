@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-25T07:30:35+00:00",
+ "generated_at": "2026-12-25T13:57:50+00:00",
  "news": [
   {
-   "id": "news-959925edd58a1037",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "detail": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the\u2026",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   "id": "news-1a034c3c76a420e8",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "detail": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the\u2026",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
   },
   {
-   "id": "news-7817774d5d0affaa",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "detail": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The\u2026",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   "id": "news-b53c2986a4bf29d6",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "detail": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security\u2026",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
   }
  ],
  "alerts": [
