@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-25T01:51:25+00:00",
+ "generated_at": "2026-12-25T07:30:35+00:00",
  "news": [
   {
-   "id": "news-512773064f913250",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "detail": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign\u2026",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   "id": "news-959925edd58a1037",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "detail": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the\u2026",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
   },
   {
-   "id": "news-ce0a01345b9eb5a2",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "detail": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score:\u2026",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   "id": "news-7817774d5d0affaa",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "detail": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The\u2026",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   }
  ],
  "alerts": [
@@ -51,7 +51,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-24",
-  "summary": "6 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-25",
+  "summary": "4 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
