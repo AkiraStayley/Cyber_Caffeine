@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:59:35+00:00",
+ "generated_at": "2026-12-25T01:51:25+00:00",
  "news": [
   {
    "id": "news-512773064f913250",
@@ -44,22 +44,6 @@
    "title": "CVE-2026-144980: Six Apart Movable Type",
    "detail": "Six Apart Movable Type Observable Discrepancy Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-138442",
-   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
-   "detail": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-145459",
-   "title": "CVE-2026-145459: Apple iOS and iPadOS",
-   "detail": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
   }
