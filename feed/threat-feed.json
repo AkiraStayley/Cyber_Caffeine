@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-26T07:30:41+00:00",
+ "generated_at": "2026-12-26T13:18:21+00:00",
  "news": [
+  {
+   "id": "news-e2f7fc1710f01712",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "detail": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on\u2026",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+  },
   {
    "id": "news-ae7e46dbea821d3f",
    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
    "detail": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer\u2026",
    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-  },
-  {
-   "id": "news-b1b86a7fbec937cb",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "detail": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed\u2026",
-   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   }
  ],
  "alerts": [],
