@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-26T01:47:03+00:00",
+ "generated_at": "2026-12-26T07:30:41+00:00",
  "news": [
   {
-   "id": "news-1a034c3c76a420e8",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "detail": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the\u2026",
-   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+   "id": "news-ae7e46dbea821d3f",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+   "detail": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer\u2026",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   },
   {
-   "id": "news-b53c2986a4bf29d6",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "detail": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security\u2026",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+   "id": "news-b1b86a7fbec937cb",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "detail": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed\u2026",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   }
  ],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-25",
-  "summary": "4 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-26",
+  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
