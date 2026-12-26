@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:57:50+00:00",
+ "generated_at": "2026-12-26T01:47:03+00:00",
  "news": [
   {
    "id": "news-1a034c3c76a420e8",
@@ -14,40 +14,7 @@
    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
   }
  ],
- "alerts": [
-  {
-   "id": "CVE-2026-156442",
-   "title": "CVE-2026-156442: Quantum CatDV",
-   "detail": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-156441",
-   "title": "CVE-2026-156441: Quantum CatDV",
-   "detail": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-125615",
-   "title": "CVE-2026-125615: Six Apart Movable Type",
-   "detail": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-144980",
-   "title": "CVE-2026-144980: Six Apart Movable Type",
-   "detail": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  }
- ],
+ "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
