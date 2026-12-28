@@ -1,11 +1,24 @@
 {
- "generated_at": "2026-12-27T13:28:58+00:00",
- "news": [],
+ "generated_at": "2026-12-28T07:30:40+00:00",
+ "news": [
+  {
+   "id": "news-fe5e5d7699d51489",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "detail": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the\u2026",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+  },
+  {
+   "id": "news-c9236509423e6aa4",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "detail": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs\u2026",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  }
+ ],
  "alerts": [],
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
  }
 }
