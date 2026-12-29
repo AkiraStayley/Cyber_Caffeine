@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T02:24:03+00:00",
+ "generated_at": "2026-12-29T07:30:32+00:00",
  "news": [
   {
-   "id": "news-25cd586db4c24d28",
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "detail": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and\u2026",
-   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+   "id": "news-456897b9712a47f6",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "detail": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published\u2026",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
   },
   {
-   "id": "news-4f0ea43b164b5f1a",
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "detail": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24,\u2026",
-   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+   "id": "news-3bc5bd7cdf774012",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "detail": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by\u2026",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
   }
  ],
  "alerts": [
@@ -43,7 +43,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-28",
-  "summary": "No new entries in CISA's Known Exploited Vulnerabilities catalog in the last 48 hours."
+  "date": "2026-12-29",
+  "summary": "3 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
