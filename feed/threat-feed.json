@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T07:30:32+00:00",
+ "generated_at": "2026-12-29T15:08:27+00:00",
  "news": [
   {
-   "id": "news-456897b9712a47f6",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "detail": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published\u2026",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   "id": "news-de7af41a0586752a",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "detail": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called\u2026",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
   },
   {
-   "id": "news-3bc5bd7cdf774012",
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "detail": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by\u2026",
-   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+   "id": "news-9b064897a592f374",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "detail": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by\u2026",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
   }
  ],
  "alerts": [
