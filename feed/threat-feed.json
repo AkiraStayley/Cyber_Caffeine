@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:51:05+00:00",
+ "generated_at": "2026-12-29T02:24:03+00:00",
  "news": [
   {
    "id": "news-25cd586db4c24d28",
@@ -14,7 +14,32 @@
    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "CVE-2026-152654",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances",
+   "detail": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-139968",
+   "title": "CVE-2026-139968: Six Apart Movable Type",
+   "detail": "Six Apart Movable Type Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155261",
+   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator",
+   "detail": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  }
+ ],
  "advisories": [],
  "outages": [],
  "report": {
