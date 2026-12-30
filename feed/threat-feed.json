@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:28:20+00:00",
+ "generated_at": "2026-12-30T18:42:40+00:00",
  "news": [
   {
    "id": "news-ffd98c4b9480cf0b",
@@ -15,6 +15,70 @@
   }
  ],
  "alerts": [
+  {
+   "id": "CVE-2026-107105",
+   "title": "CVE-2026-107105: Trellix Trellix HX Console",
+   "detail": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-149566",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter",
+   "detail": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-13403",
+   "title": "CVE-2026-13403: Trellix Trellix HX Console",
+   "detail": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-107101",
+   "title": "CVE-2026-107101: Trellix Trellix HX Console",
+   "detail": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-94182",
+   "title": "CVE-2026-94182: PaperCut PaperCut NG/MF",
+   "detail": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160616",
+   "title": "CVE-2026-160616: PaperCut PaperCut NG/MF",
+   "detail": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160618",
+   "title": "CVE-2026-160618: PaperCut NG/MF",
+   "detail": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160619",
+   "title": "CVE-2026-160619: PaperCut MF",
+   "detail": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "ransomware": false
+  },
   {
    "id": "CVE-2026-161211",
    "title": "CVE-2026-161211: Validator Nu.Validator",
