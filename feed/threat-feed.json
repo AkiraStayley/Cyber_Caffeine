@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-30T07:30:35+00:00",
+ "generated_at": "2026-12-30T14:28:20+00:00",
  "news": [
   {
-   "id": "news-08226f8f9e109994",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog,\u2026",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+   "id": "news-ffd98c4b9480cf0b",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "detail": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware\u2026",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
   },
   {
-   "id": "news-fcefd9a3dd7ae26d",
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "detail": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope,\u2026",
-   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   "id": "news-66b76588d56088e3",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "detail": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late\u2026",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
   }
  ],
  "alerts": [
