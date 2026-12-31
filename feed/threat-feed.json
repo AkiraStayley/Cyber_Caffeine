@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-31T00:03:43+00:00",
+ "generated_at": "2026-12-31T06:18:33+00:00",
  "news": [
   {
-   "id": "news-ffd98c4b9480cf0b",
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "detail": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware\u2026",
-   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+   "id": "news-153918d6176a89fe",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "detail": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after\u2026",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
   },
   {
-   "id": "news-66b76588d56088e3",
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "detail": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late\u2026",
-   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+   "id": "news-04d40ad366e0b0af",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "detail": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No\u2026",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
   }
  ],
  "alerts": [
@@ -115,7 +115,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-30",
-  "summary": "7 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2026-12-31",
+  "summary": "12 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
