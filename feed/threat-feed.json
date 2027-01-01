@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:23:35+00:00",
+ "generated_at": "2027-01-01T02:09:44+00:00",
  "news": [
   {
    "id": "news-03d57a6186f15125",
@@ -84,38 +84,6 @@
    "title": "CVE-2026-160619: PaperCut MF",
    "detail": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-161211",
-   "title": "CVE-2026-161211: Validator Nu.Validator",
-   "detail": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-52728",
-   "title": "CVE-2026-52728: pluginsGLPI GenericObject",
-   "detail": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2020-15175",
-   "title": "CVE-2020-15175: GLPI Project / Teclib GLPI",
-   "detail": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-   "action": "Apply mitigations in accordance with vendor instructions.",
-   "ransomware": false
-  },
-  {
-   "id": "CVE-2026-149358",
-   "title": "CVE-2026-149358: CAREL boss Supervisors",
-   "detail": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
    "action": "Apply mitigations in accordance with vendor instructions.",
    "ransomware": false
   }
