@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T02:09:44+00:00",
+ "generated_at": "2027-01-01T07:30:27+00:00",
  "news": [
   {
-   "id": "news-03d57a6186f15125",
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "detail": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that\u2026",
-   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+   "id": "news-98d3e29258be9eec",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "detail": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a\u2026",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   },
   {
-   "id": "news-561b229bfefdece7",
-   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
-   "detail": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems,\u2026",
-   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+   "id": "news-64e59c38ea92d225",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "detail": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its\u2026",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
   }
  ],
  "alerts": [
@@ -91,7 +91,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2026-12-31",
-  "summary": "12 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2027-01-01",
+  "summary": "9 new actively exploited vulnerabilities in the last 48 hours."
  }
 }
