@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-02T03:29:25+00:00",
+ "generated_at": "2027-01-02T07:30:37+00:00",
  "news": [
+  {
+   "id": "news-139acd1180ef1a2e",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "detail": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed\u2026",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+  },
   {
    "id": "news-f70d61ed017db5a8",
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "detail": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies.\u2026",
    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
-  },
-  {
-   "id": "news-11c38d95ae146e62",
-   "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-   "detail": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted\u2026",
-   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
   }
  ],
  "alerts": [
@@ -27,7 +27,7 @@
  "advisories": [],
  "outages": [],
  "report": {
-  "date": "2027-01-01",
-  "summary": "9 new actively exploited vulnerabilities in the last 48 hours."
+  "date": "2027-01-02",
+  "summary": "1 new actively exploited vulnerability in the last 48 hours."
  }
 }
