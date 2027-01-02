@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-02T07:30:37+00:00",
+ "generated_at": "2027-01-02T13:51:04+00:00",
  "news": [
   {
-   "id": "news-139acd1180ef1a2e",
-   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "detail": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed\u2026",
-   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+   "id": "news-97a2372dda0b46bf",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "detail": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution,\u2026",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
   },
   {
-   "id": "news-f70d61ed017db5a8",
-   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-   "detail": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies.\u2026",
-   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+   "id": "news-e79470c85461d57a",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "detail": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company\u2026",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
   }
  ],
  "alerts": [
